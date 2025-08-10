@@ -1,0 +1,79 @@
+.about-container {
+  max-width: 800px;
+  margin: 48px auto;
+  padding: 32px 24px;
+  background: linear-gradient(120deg, #fffbe7 60%, #f0f4f8 100%);
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(44, 83, 100, 0.13);
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+  color: #232526;
+  direction: rtl;
+  animation: fade 1s ease-in-out;
+}
+
+.about-container h1 {
+  color: #2c5364;
+  font-size: 2.3rem;
+  margin-bottom: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.about-container h2 {
+  color: #ffd700;
+  font-size: 1.4rem;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.about-container p {
+  font-size: 1.08rem;
+  line-height: 1.8;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.about-container ul {
+  padding-left: 24px;
+  margin-bottom: 18px;
+}
+
+.about-container li {
+  font-size: 1.05rem;
+  margin-bottom: 7px;
+  color: #2c5364;
+  position: relative;
+  padding-left: 18px;
+}
+
+.about-container li::before {
+  content: "★";
+  color: #ffd700;
+  position: absolute;
+  left: 0;
+  font-size: 1rem;
+  top: 0;
+}
+
+.about-container a {
+  color: #2c5364;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.about-container a:hover {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

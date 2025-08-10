@@ -1,0 +1,73 @@
+.add-product-form {
+  background: #fff;
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(44, 83, 100, 0.13);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+  direction: rtl;
+  height: 78vh;
+}
+
+.add-product-form input[type="text"],
+.add-product-form input[type="number"],
+.add-product-form textarea {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9f9f9;
+  transition: border 0.2s;
+  outline: none;
+  resize: none;
+}
+
+.add-product-form input[type="text"]:focus,
+.add-product-form input[type="number"]:focus,
+.add-product-form textarea:focus {
+  border: 1.5px solid #ffd700;
+  background: #fffbe7;
+}
+
+.add-product-form textarea {
+  min-height: 80px;
+  max-height: 180px;
+}
+
+.add-product-form input[type="file"] {
+  border: none;
+  background: none;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.add-product-form button[type="submit"] {
+  background: linear-gradient(90deg, #ffd700 60%, #2c5364 100%);
+  color: #222;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 0.7rem;
+  box-shadow: 0 2px 12px rgba(44, 83, 100, 0.09);
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.add-product-form button[type="submit"]:hover {
+  background: linear-gradient(90deg, #2c5364 0%, #ffd700 100%);
+  color: #fff;
+  transform: translateY(-2px) scale(1.03);
+}
+
+.add-product-form input::placeholder,
+.add-product-form textarea::placeholder {
+  color: #b0b0b0;
+  font-size: 0.98rem;
+  letter-spacing: 0.5px;
+}

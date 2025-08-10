@@ -1,0 +1,72 @@
+.product-details {
+  max-width: 500px;
+  margin: 48px auto;
+  padding: 32px 24px;
+  background: linear-gradient(120deg, #fffbe7 60%, #f0f4f8 100%);
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(44, 83, 100, 0.13);
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+  color: #232526;
+  text-align: center;
+  height: 60vh;
+  animation: fade 1s ease-in-out;
+}
+
+.product-details h2 {
+  color: #2c5364;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.product-details img {
+  max-width: 120px;
+  height: auto;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 16px #ffd70022;
+  background: #fff;
+  padding: 8px;
+}
+
+.product-details p {
+  font-size: 1.08rem;
+  margin-bottom: 10px;
+  color: #2c5364;
+}
+
+.product-details p:last-of-type {
+  color: #444;
+}
+
+.product-details button {
+  background: linear-gradient(90deg, #ffd700 60%, #2c5364 100%);
+  color: #222;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  width: 70%;
+  box-shadow: 0 2px 12px rgba(44, 83, 100, 0.09);
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.product-details button:hover {
+  background: linear-gradient(90deg, #2c5364 0%, #ffd700 100%);
+  color: #fff;
+  transform: translateY(-2px) scale(1.03);
+}
+span {
+    color: var(--primary-color);
+}@keyframes fade {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
