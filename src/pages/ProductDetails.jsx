@@ -10,7 +10,7 @@ const ProductDetails = () => {
   const { addToCart } = useContext(CartContext);
 
   useEffect(() => {
-    axios.get(`https://e-cornamce-w.up.railway.app/api/products/${id}`)
+    axios.get(`https://e-cornamce-w.up.railway.app//api/products/${id}`)
       .then(res => setProduct(res.data))
       .catch(err => console.error(err));
   }, [id]);
@@ -21,7 +21,7 @@ const ProductDetails = () => {
     <div className="product-details">
       <h2>{product.name}</h2>
       {product.image && (
-        <img src={`https://e-cornamce-w.up.railway.app/uploads/${product.image}`} alt={product.name} />
+        <img src={`https://e-cornamce-w.up.railway.app//uploads/${product.image}`} alt={product.name} />
       )}
       <p>Price: <span>${product.price}</span></p>
       <button onClick={() => { alert('Product added to cart!'); addToCart(product); }}>Add to Cart</button>

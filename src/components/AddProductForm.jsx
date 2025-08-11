@@ -50,7 +50,7 @@ const AddProductForm = () => {
         },
       };
 
-      const res = await axios.post('https://e-cornamce-w.up.railway.app/api/admin/product/all', data, config);
+      const res = await axios.post('https://e-cornamce-w.up.railway.app//api/admin/product/all', data, config);
 
       console.log('Product added:', res.data);
       alert('تم رفع المنتج بنجاح!');

@@ -14,7 +14,7 @@ const Cart = () => {
   const handleCheckout = async () => {
     const stripe = await stripePromise;
 
-    const response = await axios.post('https://e-cornamce-w.up.railway.app/api/create-checkout-session', {
+    const response = await axios.post('https://e-cornamce-w.up.railway.app//api/create-checkout-session', {
       cartItems,
     });
 
@@ -27,7 +27,7 @@ const Cart = () => {
       <h2>Your Cart</h2>
       {cartItems.map(item => (
         <div key={item._id} className="cart-item">
-          <img src={`https://e-cornamce-w.up.railway.app/uploads/${item.image}`} alt={item.name} />
+          <img src={`https://e-cornamce-w.up.railway.app//uploads/${item.image}`} alt={item.name} />
           <h3>{item.name}</h3>
           <div className="item-details">
             <p>Price: <span>${item.price} x {item.quantity}</span> </p>
