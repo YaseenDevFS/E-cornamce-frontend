@@ -13,7 +13,7 @@ function Register() {
     e.preventDefault()
 
     try {
-      await axios.post("https://e-cornamce-w.up.railway.app//api/users/register", {
+      await axios.post("https://e-cornamce-backend-production.up.railway.app/api/users/register", {
         name,
         email,
         password
